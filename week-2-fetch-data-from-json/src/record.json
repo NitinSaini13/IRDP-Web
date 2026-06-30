@@ -1,0 +1,46 @@
+[
+  {
+    "id": 101,
+    "name": "Aman Verma",
+    "department": [
+        {
+            "dep":"IT"
+        }
+    ],
+    "salary": 50000,
+    "city": "Delhi"
+  },
+  {
+    "id": 102,
+    "name": "Riya Gupta",
+    "department": [
+        {
+            "dep":"HR"
+        }
+    ],
+    "salary": 45000,
+    "city": "Gurugram"
+  },
+  {
+    "id": 103,
+    "name": "Karan Singh",
+    "department": [
+        {
+            "dep":"Finance"
+        }
+    ],
+    "salary": 60000,
+    "city": "Noida"
+  },
+   {
+    "id": 104,
+    "name": "Nitin Saini",
+     "department": [
+        {
+            "dep":"IT"
+        }
+    ],
+    "salary": 150000,
+    "city": "Gurugram"
+  }
+]

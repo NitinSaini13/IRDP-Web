@@ -1,0 +1,705 @@
+{
+  "projects": [
+    {
+      "id": "P-7",
+      "projectName": "Cloud Migration Platform",
+      "client": "Netflix",
+      "leadName": "Suresh Kumar",
+      "industry": "Technology",
+      "service": "Cloud Services",
+      "projectType": "Enterprise",
+      "description": "Large-scale cloud migration from on-premise to AWS with zero downtime strategy.",
+      "projectManager": "Suresh Kumar",
+      "pointOfContact": "David Miller",
+      "stage": "Completed",
+      "status": "On Track",
+      "progress": 100,
+      "members": [
+        {
+          "id": 17,
+          "name": "Suresh Kumar",
+          "email": "suresh@company.com",
+          "role": "Project Manager",
+          "avatar": ""
+        },
+        {
+          "id": 18,
+          "name": "David Miller",
+          "email": "david@company.com",
+          "role": "Cloud Architect",
+          "avatar": ""
+        }
+      ],
+      "milestones": [
+        {
+          "id": 1,
+          "name": "Infrastructure Assessment",
+          "description": "Assess current infrastructure and dependencies",
+          "status": "In Progress",
+          "progress": 50
+        },
+        {
+          "id": 2,
+          "name": "Migration Strategy",
+          "description": "Define migration strategy and timeline",
+          "status": "Pending",
+          "progress": 0
+        }
+      ],
+      "lastActivity": "2026-06-27T11:00:00.000Z",
+      "startDate": "2026-06-25",
+      "targetDate": "2026-12-31",
+      "createdAt": "2026-06-25T09:00:00.000Z",
+      "updatedAt": "2026-06-27T11:00:00.000Z"
+    },
+    {
+      "id": "P-8",
+      "projectName": "Social Media Analytics Tool",
+      "client": "Meta",
+      "leadName": "Neha Kapoor",
+      "industry": "Technology",
+      "service": "Data Analytics",
+      "projectType": "Product",
+      "description": "Advanced social media analytics platform with sentiment analysis and trend prediction.",
+      "projectManager": "Neha Kapoor",
+      "pointOfContact": "James Wilson",
+      "stage": "Execution",
+      "status": "On Track",
+      "progress": 65,
+      "members": [
+        {
+          "id": 19,
+          "name": "Neha Kapoor",
+          "email": "neha@company.com",
+          "role": "Project Manager",
+          "avatar": ""
+        },
+        {
+          "id": 20,
+          "name": "James Wilson",
+          "email": "james@company.com",
+          "role": "Data Scientist",
+          "avatar": ""
+        },
+        {
+          "id": 21,
+          "name": "Arun Gupta",
+          "email": "arun@company.com",
+          "role": "Frontend Developer",
+          "avatar": ""
+        }
+      ],
+      "milestones": [
+        {
+          "id": 1,
+          "name": "Data Collection Pipeline",
+          "description": "Build data collection from social APIs",
+          "status": "Completed",
+          "progress": 100
+        },
+        {
+          "id": 2,
+          "name": "ML Model Training",
+          "description": "Train sentiment analysis models",
+          "status": "Completed",
+          "progress": 100
+        },
+        {
+          "id": 3,
+          "name": "Dashboard Development",
+          "description": "Create analytics dashboard",
+          "status": "In Progress",
+          "progress": 70
+        }
+      ],
+      "lastActivity": "2026-06-26T17:00:00.000Z",
+      "startDate": "2026-04-01",
+      "targetDate": "2026-08-15",
+      "createdAt": "2026-04-01T08:00:00.000Z",
+      "updatedAt": "2026-06-26T17:00:00.000Z"
+    },
+    {
+      "id": "P-9",
+      "projectName": "Inventory Management System",
+      "client": "Walmart",
+      "leadName": "Rajesh Mehta",
+      "industry": "Retail",
+      "service": "Web Development",
+      "projectType": "Enterprise",
+      "description": "Real-time inventory tracking system with RFID integration and automated reordering.",
+      "projectManager": "Rajesh Mehta",
+      "pointOfContact": "Sarah Johnson",
+      "stage": "Planning",
+      "status": "On Track",
+      "progress": 20,
+      "members": [
+        {
+          "id": 22,
+          "name": "Rajesh Mehta",
+          "email": "rajesh@company.com",
+          "role": "Project Manager",
+          "avatar": ""
+        },
+        {
+          "id": 23,
+          "name": "Sarah Johnson",
+          "email": "sarah@company.com",
+          "role": "Business Analyst",
+          "avatar": ""
+        }
+      ],
+      "milestones": [
+        {
+          "id": 1,
+          "name": "Requirements Analysis",
+          "description": "Analyze current inventory processes",
+          "status": "Completed",
+          "progress": 100
+        },
+        {
+          "id": 2,
+          "name": "System Architecture",
+          "description": "Design system architecture",
+          "status": "In Progress",
+          "progress": 30
+        }
+      ],
+      "lastActivity": "2026-06-27T08:30:00.000Z",
+      "startDate": "2026-06-20",
+      "targetDate": "2026-10-15",
+      "createdAt": "2026-06-20T10:00:00.000Z",
+      "updatedAt": "2026-06-27T08:30:00.000Z"
+    },
+    {
+      "id": "P-10",
+      "projectName": "E-Learning Platform",
+      "client": "Byju's",
+      "leadName": "Pooja Sharma",
+      "industry": "Education",
+      "service": "Full Stack Development",
+      "projectType": "Product",
+      "description": "Interactive e-learning platform with video courses, live sessions, and assessment tools.",
+      "projectManager": "Pooja Sharma",
+      "pointOfContact": "Arun Nair",
+      "stage": "Execution",
+      "status": "At Risk",
+      "progress": 55,
+      "members": [
+        {
+          "id": 24,
+          "name": "Pooja Sharma",
+          "email": "pooja@company.com",
+          "role": "Project Manager",
+          "avatar": ""
+        },
+        {
+          "id": 25,
+          "name": "Arun Nair",
+          "email": "arun.n@company.com",
+          "role": "Full Stack Developer",
+          "avatar": ""
+        },
+        {
+          "id": 26,
+          "name": "Meera Desai",
+          "email": "meera@company.com",
+          "role": "UI/UX Designer",
+          "avatar": ""
+        }
+      ],
+      "milestones": [
+        {
+          "id": 1,
+          "name": "Platform Design",
+          "description": "Design user interface and experience",
+          "status": "Completed",
+          "progress": 100
+        },
+        {
+          "id": 2,
+          "name": "Content Management",
+          "description": "Build content management system",
+          "status": "In Progress",
+          "progress": 60
+        },
+        {
+          "id": 3,
+          "name": "Video Streaming",
+          "description": "Integrate video streaming capabilities",
+          "status": "In Progress",
+          "progress": 40
+        }
+      ],
+      "lastActivity": "2026-06-25T13:00:00.000Z",
+      "startDate": "2026-03-15",
+      "targetDate": "2026-09-30",
+      "createdAt": "2026-03-15T09:00:00.000Z",
+      "updatedAt": "2026-06-25T13:00:00.000Z"
+    },
+    {
+      "id": "P-11",
+      "projectName": "Real Estate CRM",
+      "client": "DLF Limited",
+      "leadName": "Amit Bansal",
+      "industry": "Real Estate",
+      "service": "Web Development",
+      "projectType": "Client",
+      "description": "Property management CRM with lead tracking, site visits, and booking management.",
+      "projectManager": "Amit Bansal",
+      "pointOfContact": "Rajesh Khanna",
+      "stage": "Execution",
+      "status": "On Track",
+      "progress": 80,
+      "members": [
+        {
+          "id": 27,
+          "name": "Amit Bansal",
+          "email": "amit.b@company.com",
+          "role": "Project Manager",
+          "avatar": ""
+        },
+        {
+          "id": 28,
+          "name": "Rajesh Khanna",
+          "email": "rajesh.k@company.com",
+          "role": "Senior Developer",
+          "avatar": ""
+        }
+      ],
+      "milestones": [
+        {
+          "id": 1,
+          "name": "Lead Management Module",
+          "description": "Develop lead tracking and assignment",
+          "status": "Completed",
+          "progress": 100
+        },
+        {
+          "id": 2,
+          "name": "Property Listing",
+          "description": "Create property listing and search",
+          "status": "Completed",
+          "progress": 100
+        },
+        {
+          "id": 3,
+          "name": "Payment Integration",
+          "description": "Integrate payment gateway for bookings",
+          "status": "In Progress",
+          "progress": 75
+        }
+      ],
+      "lastActivity": "2026-06-27T09:45:00.000Z",
+      "startDate": "2026-04-10",
+      "targetDate": "2026-07-30",
+      "createdAt": "2026-04-10T08:00:00.000Z",
+      "updatedAt": "2026-06-27T09:45:00.000Z"
+    },
+    {
+      "id": "P-12",
+      "projectName": "Manufacturing ERP System",
+      "client": "Tata Motors",
+      "leadName": "Sanjay Patel",
+      "industry": "Manufacturing",
+      "service": "Enterprise Software",
+      "projectType": "Enterprise",
+      "description": "End-to-end ERP system for manufacturing operations, supply chain, and quality control.",
+      "projectManager": "Sanjay Patel",
+      "pointOfContact": "Michael Chen",
+      "stage": "Planning",
+      "status": "Active",
+      "progress": 35,
+      "members": [
+        {
+          "id": 29,
+          "name": "Sanjay Patel",
+          "email": "sanjay@company.com",
+          "role": "Project Manager",
+          "avatar": ""
+        },
+        {
+          "id": 30,
+          "name": "Michael Chen",
+          "email": "michael@company.com",
+          "role": "ERP Consultant",
+          "avatar": ""
+        }
+      ],
+      "milestones": [
+        {
+          "id": 1,
+          "name": "Process Analysis",
+          "description": "Analyze existing manufacturing processes",
+          "status": "Completed",
+          "progress": 100
+        },
+        {
+          "id": 2,
+          "name": "ERP Module Design",
+          "description": "Design ERP modules and workflows",
+          "status": "In Progress",
+          "progress": 45
+        }
+      ],
+      "lastActivity": "2026-06-20T14:00:00.000Z",
+      "startDate": "2026-05-01",
+      "targetDate": "2027-01-15",
+      "createdAt": "2026-05-01T09:00:00.000Z",
+      "updatedAt": "2026-06-20T14:00:00.000Z"
+    },
+    {
+      "id": "P-13",
+      "projectName": "Telemedicine Mobile App",
+      "client": "Practo",
+      "leadName": "Divya Reddy",
+      "industry": "Healthcare",
+      "service": "Mobile Development",
+      "projectType": "Product",
+      "description": "Mobile telemedicine app with video consultations, prescription management, and health records.",
+      "projectManager": "Divya Reddy",
+      "pointOfContact": "Dr. Arjun Singh",
+      "stage": "Execution",
+      "status": "On Track",
+      "progress": 60,
+      "members": [
+        {
+          "id": 31,
+          "name": "Divya Reddy",
+          "email": "divya@company.com",
+          "role": "Project Manager",
+          "avatar": ""
+        },
+        {
+          "id": 32,
+          "name": "Dr. Arjun Singh",
+          "email": "arjun@company.com",
+          "role": "Medical Advisor",
+          "avatar": ""
+        },
+        {
+          "id": 33,
+          "name": "Rohit Verma",
+          "email": "rohit.v@company.com",
+          "role": "Mobile Developer",
+          "avatar": ""
+        }
+      ],
+      "milestones": [
+        {
+          "id": 1,
+          "name": "HIPAA Compliance",
+          "description": "Ensure HIPAA compliance requirements",
+          "status": "Completed",
+          "progress": 100
+        },
+        {
+          "id": 2,
+          "name": "Video Consultation",
+          "description": "Build video consultation feature",
+          "status": "Completed",
+          "progress": 100
+        },
+        {
+          "id": 3,
+          "name": "Prescription Module",
+          "description": "Develop e-prescription system",
+          "status": "In Progress",
+          "progress": 50
+        }
+      ],
+      "lastActivity": "2026-06-26T11:30:00.000Z",
+      "startDate": "2026-03-20",
+      "targetDate": "2026-08-30",
+      "createdAt": "2026-03-20T10:00:00.000Z",
+      "updatedAt": "2026-06-26T11:30:00.000Z"
+    },
+    {
+      "id": "P-14",
+      "projectName": "Digital Payment Gateway",
+      "client": "Paytm",
+      "leadName": "Karthik Iyer",
+      "industry": "Finance",
+      "service": "Full Stack Development",
+      "projectType": "Product",
+      "description": "Secure digital payment gateway supporting UPI, cards, and net banking with fraud detection.",
+      "projectManager": "Karthik Iyer",
+      "pointOfContact": "Anand Kumar",
+      "stage": "Execution",
+      "status": "At Risk",
+      "progress": 40,
+      "members": [
+        {
+          "id": 34,
+          "name": "Karthik Iyer",
+          "email": "karthik@company.com",
+          "role": "Project Manager",
+          "avatar": ""
+        },
+        {
+          "id": 35,
+          "name": "Anand Kumar",
+          "email": "anand@company.com",
+          "role": "Security Specialist",
+          "avatar": ""
+        }
+      ],
+      "milestones": [
+        {
+          "id": 1,
+          "name": "Security Architecture",
+          "description": "Design payment security architecture",
+          "status": "Completed",
+          "progress": 100
+        },
+        {
+          "id": 2,
+          "name": "UPI Integration",
+          "description": "Integrate UPI payment system",
+          "status": "In Progress",
+          "progress": 60
+        },
+        {
+          "id": 3,
+          "name": "Fraud Detection",
+          "description": "Implement AI-based fraud detection",
+          "status": "Pending",
+          "progress": 0
+        }
+      ],
+      "lastActivity": "2026-06-24T16:00:00.000Z",
+      "startDate": "2026-04-15",
+      "targetDate": "2026-09-30",
+      "createdAt": "2026-04-15T09:00:00.000Z",
+      "updatedAt": "2026-06-24T16:00:00.000Z"
+    },
+    {
+      "id": "P-15",
+      "projectName": "IoT Fleet Management",
+      "client": "Maersk",
+      "leadName": "Vikram Rao",
+      "industry": "Logistics",
+      "service": "IoT Development",
+      "projectType": "Enterprise",
+      "description": "IoT-based fleet management system with real-time GPS tracking, fuel monitoring, and predictive maintenance.",
+      "projectManager": "Vikram Rao",
+      "pointOfContact": "Thomas Anderson",
+      "stage": "Planning",
+      "status": "On Track",
+      "progress": 25,
+      "members": [
+        {
+          "id": 36,
+          "name": "Vikram Rao",
+          "email": "vikram.r@company.com",
+          "role": "Project Manager",
+          "avatar": ""
+        },
+        {
+          "id": 37,
+          "name": "Thomas Anderson",
+          "email": "thomas@company.com",
+          "role": "IoT Architect",
+          "avatar": ""
+        }
+      ],
+      "milestones": [
+        {
+          "id": 1,
+          "name": "Device Selection",
+          "description": "Select IoT devices and sensors",
+          "status": "Completed",
+          "progress": 100
+        },
+        {
+          "id": 2,
+          "name": "Dashboard Design",
+          "description": "Design fleet tracking dashboard",
+          "status": "In Progress",
+          "progress": 40
+        }
+      ],
+      "lastActivity": "2026-06-27T07:00:00.000Z",
+      "startDate": "2026-06-10",
+      "targetDate": "2026-11-30",
+      "createdAt": "2026-06-10T08:00:00.000Z",
+      "updatedAt": "2026-06-27T07:00:00.000Z"
+    },
+    {
+      "id": "P-16",
+      "projectName": "Cybersecurity Audit Platform",
+      "client": "Infosys",
+      "leadName": "Meera Krishnan",
+      "industry": "Technology",
+      "service": "Cybersecurity",
+      "projectType": "Internal",
+      "description": "Automated cybersecurity audit platform with vulnerability scanning and compliance reporting.",
+      "projectManager": "Meera Krishnan",
+      "pointOfContact": "Alex Turner",
+      "stage": "Completed",
+      "status": "On Track",
+      "progress": 100,
+      "members": [
+        {
+          "id": 38,
+          "name": "Meera Krishnan",
+          "email": "meera@company.com",
+          "role": "Project Manager",
+          "avatar": ""
+        },
+        {
+          "id": 39,
+          "name": "Alex Turner",
+          "email": "alex@company.com",
+          "role": "Security Analyst",
+          "avatar": ""
+        }
+      ],
+      "milestones": [
+        {
+          "id": 1,
+          "name": "Vulnerability Scanner",
+          "description": "Build automated vulnerability scanner",
+          "status": "Completed",
+          "progress": 100
+        },
+        {
+          "id": 2,
+          "name": "Compliance Reports",
+          "description": "Generate compliance reports",
+          "status": "Completed",
+          "progress": 100
+        },
+        {
+          "id": 3,
+          "name": "Dashboard",
+          "description": "Security analytics dashboard",
+          "status": "Completed",
+          "progress": 100
+        }
+      ],
+      "lastActivity": "2026-06-25T18:00:00.000Z",
+      "startDate": "2026-02-01",
+      "targetDate": "2026-06-20",
+      "createdAt": "2026-02-01T09:00:00.000Z",
+      "updatedAt": "2026-06-25T18:00:00.000Z"
+    },
+    {
+      "id": "P-17",
+      "projectName": "Smart City Dashboard",
+      "client": "Government of India",
+      "leadName": "Ravi Shankar",
+      "industry": "Government",
+      "service": "Data Analytics",
+      "projectType": "Government",
+      "description": "Smart city dashboard for monitoring traffic, pollution, energy, and public services in real-time.",
+      "projectManager": "Ravi Shankar",
+      "pointOfContact": "Suresh Menon",
+      "stage": "Execution",
+      "status": "On Track",
+      "progress": 50,
+      "members": [
+        {
+          "id": 40,
+          "name": "Ravi Shankar",
+          "email": "ravi@company.com",
+          "role": "Project Manager",
+          "avatar": ""
+        },
+        {
+          "id": 41,
+          "name": "Suresh Menon",
+          "email": "suresh.m@company.com",
+          "role": "IoT Specialist",
+          "avatar": ""
+        },
+        {
+          "id": 42,
+          "name": "Geeta Sharma",
+          "email": "geeta@company.com",
+          "role": "GIS Expert",
+          "avatar": ""
+        }
+      ],
+      "milestones": [
+        {
+          "id": 1,
+          "name": "Sensor Deployment",
+          "description": "Deploy IoT sensors across city",
+          "status": "Completed",
+          "progress": 100
+        },
+        {
+          "id": 2,
+          "name": "Data Integration",
+          "description": "Integrate multiple data sources",
+          "status": "In Progress",
+          "progress": 55
+        },
+        {
+          "id": 3,
+          "name": "GIS Mapping",
+          "description": "Create GIS-based city mapping",
+          "status": "In Progress",
+          "progress": 35
+        }
+      ],
+      "lastActivity": "2026-06-26T09:15:00.000Z",
+      "startDate": "2026-05-01",
+      "targetDate": "2026-12-31",
+      "createdAt": "2026-05-01T08:00:00.000Z",
+      "updatedAt": "2026-06-26T09:15:00.000Z"
+    },
+    {
+      "id": "P-18",
+      "projectName": "Blockchain Supply Chain",
+      "client": "Flipkart",
+      "leadName": "Deepak Malhotra",
+      "industry": "E-commerce",
+      "service": "Blockchain Development",
+      "projectType": "Innovation",
+      "description": "Blockchain-based supply chain tracking system for product authenticity and transparency.",
+      "projectManager": "Deepak Malhotra",
+      "pointOfContact": "Lisa Park",
+      "stage": "Planning",
+      "status": "On Track",
+      "progress": 25,
+      "members": [
+        {
+          "id": 43,
+          "name": "Deepak Malhotra",
+          "email": "deepak@company.com",
+          "role": "Project Manager",
+          "avatar": ""
+        },
+        {
+          "id": 44,
+          "name": "Lisa Park",
+          "email": "lisa@company.com",
+          "role": "Blockchain Developer",
+          "avatar": ""
+        }
+      ],
+      "milestones": [
+        {
+          "id": 1,
+          "name": "Blockchain Selection",
+          "description": "Select blockchain platform",
+          "status": "Completed",
+          "progress": 100
+        },
+        {
+          "id": 2,
+          "name": "Smart Contracts",
+          "description": "Develop smart contracts",
+          "status": "Completed",
+          "progress": 100
+        }
+      ],
+      "lastActivity": "2026-06-27T10:30:00.000Z",
+      "startDate": "2026-06-15",
+      "targetDate": "2026-10-30",
+      "createdAt": "2026-06-15T10:00:00.000Z",
+      "updatedAt": "2026-06-27T10:30:00.000Z"
+    }
+  ]
+}

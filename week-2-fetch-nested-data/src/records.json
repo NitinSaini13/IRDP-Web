@@ -1,0 +1,55 @@
+{
+  "employee_id": "EMP-2026-8941",
+  "is_active": true,
+  "personal_details": {
+    "first_name": "Jane",
+    "last_name": "Doe",
+    "gender": "Female",
+    "contact": {
+      "email": "jane.doe@company.com",
+      "phone": "+1-555-0199" 
+    }
+  },
+  "employment_details": {
+    "job_title": "Senior Software Engineer",
+    "date_of_joining": "2022-04-15",
+    "salary": 125000,
+    "department": {
+      "department_id": "DEPT-TECH-04",
+      "name": "Engineering",
+      "manager_id": "EMP-2020-0012"
+    }
+  },
+  "addresses": [
+    {
+      "type": "Permanent",
+      "street": "123 Main Street",
+      "city": "Austin",
+      "state": "Texas",
+      "zip_code": "78701",
+      "country": "USA"
+    },
+    {
+      "type": "Current",
+      "street": "456 Innovation Way",
+      "city": "San Francisco",
+      "state": "California",
+      "zip_code": "94105",
+      "country": "USA"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Python",
+      "level": "Expert"
+    },
+    {
+      "name": "JSON Processing",
+      "level": "Intermediate"
+    },
+    {
+      "name": "AWS Cloud",
+      "level": "Advanced"
+    }
+  ]
+}
